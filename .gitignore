@@ -1,0 +1,24 @@
+# Recursos pessoais e audiovisuais ficam fora do Git
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.pdf
+.env
+.env.*
+*.pem
+*.key
+secrets/
+private/
+assets/
+__pycache__/
+
+# Esta lista não substitui revisão humana do conteúdo e do histórico.
